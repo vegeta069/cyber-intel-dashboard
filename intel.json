@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-14T06:48:01Z",
+  "refresh_seconds": 900,
+  "health": "ok",
+  "source_health": {
+    "openai": {
+      "status": "ok",
+      "label": "OpenAI official status"
+    },
+    "bing_outages": {
+      "status": "ok",
+      "label": "Bing News · outage",
+      "items": 12
+    },
+    "bing_pakistan": {
+      "status": "ok",
+      "label": "Bing News · pakistan",
+      "items": 1
+    },
+    "bing_cyber": {
+      "status": "ok",
+      "label": "Bing News · cybersecurity",
+      "items": 12
+    }
+  },
+  "incidents": [
+    {
+      "id": "openai-01M9RNR3B60NGC52DM88NQ673R",
+      "name": "OpenAI · Elevated error rates in ChatGPT, Codex",
+      "scope": "global",
+      "type": "service",
+      "severity": "medium",
+      "status": "Monitoring",
+      "confidence": 99,
+      "official": true,
+      "updated": "2026-12-13T21:56:13Z",
+      "summary": "We’ve applied a mitigation and are monitoring the affected services to confirm recovery.",
+      "facts": [
+        [
+          "Provider status",
+          "Monitoring"
+        ],
+        [
+          "Impact",
+          "Minor"
+        ],
+        [
+          "Updated",
+          "2026-12-13T21:56:13Z"
+        ]
+      ],
+      "analysis": "Official provider incident. Individual availability may vary by product, model and subscription tier.",
+      "caveat": "An outage is not evidence of a cyberattack unless the provider or corroborated evidence establishes that cause.",
+      "sources": [
+        [
+          "OpenAI Status",
+          "https://status.openai.com/"
+        ]
+      ]
+    },
+    {
+      "id": "news-0-7508932",
+      "name": "Instagram error hits thousands in global Meta outage",
+      "scope": "global",
+      "type": "service",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 78,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 22:46:00 GMT",
+      "summary": "Meta's family of apps went down across much of the world late Sunday night, US Eastern time. Facebook, Instagram, WhatsApp, Messenger and Muse all stopped ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Global"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 22:46:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.absolutegeeks.com/tech-news/instagram-something-went-wrong-error-hits-thousands-in-global-meta-outage/"
+        ]
+      ]
+    },
+    {
+      "id": "news-1-9069183",
+      "name": "Microsoft Down Again: Second Major Global Outage In Just 27 Days, What Went Wrong?",
+      "scope": "global",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 78,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 22:28:00 GMT",
+      "summary": "Microsoft Azure's global outage disrupted cloud services across multiple regions and affected IndiGo operations, leading to 268 flight cancellations. Was there a cyberattack behind the outage? Know ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Global"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 22:28:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.msn.com/en-in/news/other/microsoft-down-again-second-major-global-outage-in-just-27-days-what-went-wrong/ar-AA2jtNQN"
+        ]
+      ]
+    },
+    {
+      "id": "news-8-3404017",
+      "name": "Mortgage aggregator confirms cyber breach",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "summary": "No customer data accessed, but two broker-facing websites remain offline amid wave of cyber incidents across Australia ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 16:00:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.mpamag.com/au/news/general/mortgage-aggregator-confirms-cyber-breach/600915"
+        ]
+      ]
+    },
+    {
+      "id": "news-9-6637333",
+      "name": "Origin Energy hit by second data breach after cyber attack on 1Bill app",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 15:52:00 GMT",
+      "summary": "Energy giant Origin has been hit with its second cyber security breach within months. In an announcement to the ASX on Monday, Origin said it was investigating a cyber security breach at its wholly ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 15:52:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.news.com.au/technology/online/hacking/origin-energy-hit-by-second-data-breach-after-cyber-attack-on-1bill-app/news-story/1b1ad72b5ece88d6c8dae6bb2a83502b"
+        ]
+      ]
+    },
+    {
+      "id": "news-10-5842248",
+      "name": "Travelodge becomes latest UK company to suffer suspected cyber-attack as chain warns of breach",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 15:27:00 GMT",
+      "summary": "The hotelier has suspended online booking amendments and cancellations as a precaution, following a series of cyber incidents affecting British organisations.",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 15:27:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/"
+        ]
+      ]
+    },
+    {
+      "id": "news-11-5381346",
+      "name": "Woolworths cyber attack: what it means for you, and what to do now",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 15:21:00 GMT",
+      "summary": "Online shopping is still down, rewards points are patchy and scammers may know your name and birthday. Here's where things stand and how to protect yourself.",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 15:21:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.oversixty.com.au/finance/woolworths-cyber-attack-what-it-means-for-you-and-what-to-do-now/"
+        ]
+      ]
+    },
+    {
+      "id": "news-12-3196715",
+      "name": "Regional Australia Bank investigates cyberattack and potential data breach",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 13:18:00 GMT",
+      "summary": "Regional Australia Bank is investigating a cyberattack that may have exposed customer contact details, account information and historical banking transactions ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 13:18:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://beinsure.com/news/regional-australia-bank-cyberattack-potential-data-breach/"
+        ]
+      ]
+    },
+    {
+      "id": "news-13-4687879",
+      "name": "MDOT hit with cybersecurity attack, investigation underway",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 12:52:00 GMT",
+      "summary": "MEMPHIS, Tenn. — The Mississippi Department of Transportation is investigating a potential data breach after a cybersecurity attack. On Sunday, December 13, MDOT announced that it is working with ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 12:52:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.localmemphis.com/article/news/local/mdot-cybersecurity-attack/522-29536b66-a803-4396-9255-9ec43d16a83f"
+        ]
+      ]
+    },
+    {
+      "id": "news-15-3599612",
+      "name": "Full list of companies hit by cyber attacks this week as personal data stolen – is yours at risk?",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 07:43:00 GMT",
+      "summary": "SEVERAL of the UK’s largest banks, airlines and DIY chains have been hit with cyber attacks this week – with some reporting personal information has been stolen. AI has made it easier for ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 07:43:00 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.thesun.co.uk/money/41378129/companies-hit-by-cyber-attacks-data-stolen/"
+        ]
+      ]
+    },
+    {
+      "id": "news-16-2280710",
+      "name": "Ryanair among major airlines hit by cyber attack as hundreds of thousands of passengers affected",
+      "scope": "regional",
+      "type": "cyber",
+      "severity": "high",
+      "status": "Reported",
+      "confidence": 70,
+      "official": false,
+      "updated": "Sun, 13 Dec 2026 05:36:05 GMT",
+      "summary": "Hundreds of thousands of airline passengers have had their personal information compromised following a cyber attack on a third-party payment processing company. Ryanair, Jet2, Wizz Air and Virgin ...",
+      "facts": [
+        [
+          "Source class",
+          "News / OSINT"
+        ],
+        [
+          "Geographic signal",
+          "Regional"
+        ],
+        [
+          "Published",
+          "Sun, 13 Dec 2026 05:36:05 GMT"
+        ]
+      ],
+      "analysis": "Current reporting indicates an operational or security event. Scope and root cause require confirmation from the affected provider.",
+      "caveat": "Secondary reporting is a detection signal, not authoritative root-cause attribution.",
+      "sources": [
+        [
+          "Original report",
+          "https://www.msn.com/en-ae/news/other/ryanair-among-major-airlines-hit-by-cyber-attack-as-hundreds-of-thousands-of-passengers-affected/ar-AA2jswuZ"
+        ]
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "Instagram error hits thousands in global Meta outage",
+      "url": "https://www.absolutegeeks.com/tech-news/instagram-something-went-wrong-error-hits-thousands-in-global-meta-outage/",
+      "published": "Sun, 13 Dec 2026 22:46:00 GMT",
+      "summary": "Meta's family of apps went down across much of the world late Sunday night, US Eastern time. Facebook, Instagram, WhatsApp, Messenger and Muse all stopped ...",
+      "category": "outage"
+    },
+    {
+      "title": "Microsoft Down Again: Second Major Global Outage In Just 27 Days, What Went Wrong?",
+      "url": "https://www.msn.com/en-in/news/other/microsoft-down-again-second-major-global-outage-in-just-27-days-what-went-wrong/ar-AA2jtNQN",
+      "published": "Sun, 13 Dec 2026 22:28:00 GMT",
+      "summary": "Microsoft Azure's global outage disrupted cloud services across multiple regions and affected IndiGo operations, leading to 268 flight cancellations. Was there a cyberattack behind the outage? Know ...",
+      "category": "outage"
+    },
+    {
+      "title": "Microsoft Azure outage: Fresh disruption puts global cloud infrastructure in focus, over 280 IndiGo flights cancelled - What we know so far",
+      "url": "https://www.etnownews.com/technology/microsoft-azure-outage-fresh-disruption-puts-global-cloud-infrastructure-in-focus-over-280-indigo-flights-cancelled-what-we-know-so-far-article-156669902",
+      "published": "Sun, 13 Dec 2026 22:00:00 GMT",
+      "summary": "The Microsoft Azure disruptions forced IndiGo to change the schedule of a number of flights and asked the passengers to keep a track of the flight status.",
+      "category": "outage"
+    },
+    {
+      "title": "Meta's Instagram, Facebook and WhatsApp hit by global service outage",
+      "url": "https://www.msn.com/en-us/technology/software/meta-s-instagram-facebook-and-whatsapp-hit-by-global-service-outage/ar-AA2juqlG",
+      "published": "Sun, 13 Dec 2026 21:51:09 GMT",
+      "summary": "Meta's Instagram, Facebook, Muse and WhatsApp experienced widespread outages starting Sunday night affecting people around the world, including thousands of users in the U.S.",
+      "category": "outage"
+    },
+    {
+      "title": "Microsoft Azure outage: Full list of affected services, cause and recovery status",
+      "url": "https://www.msn.com/en-in/technology/tech-companies/microsoft-azure-outage-full-list-of-affected-services-cause-and-recovery-status/ar-AA2junfy",
+      "published": "Sun, 13 Dec 2026 20:14:44 GMT",
+      "summary": "Microsoft Azure suffered a major global outage affecting 37 regions after a critical software component managing storage servers malfunctioned. Microsoft has initiated recovery measures, with several ...",
+      "category": "outage"
+    },
+    {
+      "title": "Instagram, Facebook and Whatsapp suffer global outage",
+      "url": "https://tickernews.co/instagram-facebook-and-whatsapp-suffer-global-outage/",
+      "published": "Sun, 13 Dec 2026 18:56:00 GMT",
+      "summary": "Instagram and other Meta platforms are down for users in Australia and worldwide. No cause confirmed yet; Meta's service status page lists \"high disruptions\".",
+      "category": "outage"
+    },
+    {
+      "title": "Facebook, Instagram and WhatsApp face outages in Pakistan and across the world",
+      "url": "https://profit.pakistantoday.com.pk/2026/12/14/facebook-instagram-and-whatsapp-face-outages-in-pakistan-and-across-the-world",
+      "published": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "summary": "Over 32,900 Instagram users report service disruptions in the US alone; Meta yet to explain cause of widespread outage ...",
+      "category": "outage"
+    },
+    {
+      "title": "WhatsApp down: Meta outage sees service disruption as Facebook and Instagram impacted",
+      "url": "https://www.arabianbusiness.com/abnews/whatsapp-down-meta-facebook-instagram",
+      "published": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "summary": "Outage tracker DownDetector records a sharp spike in user complaints as connectivity issues disrupt Meta’s core social and messaging platforms.",
+      "category": "outage"
+    },
+    {
+      "title": "Mortgage aggregator confirms cyber breach",
+      "url": "https://www.mpamag.com/au/news/general/mortgage-aggregator-confirms-cyber-breach/600915",
+      "published": "Sun, 13 Dec 2026 16:00:00 GMT",
+      "summary": "No customer data accessed, but two broker-facing websites remain offline amid wave of cyber incidents across Australia ...",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Origin Energy hit by second data breach after cyber attack on 1Bill app",
+      "url": "https://www.news.com.au/technology/online/hacking/origin-energy-hit-by-second-data-breach-after-cyber-attack-on-1bill-app/news-story/1b1ad72b5ece88d6c8dae6bb2a83502b",
+      "published": "Sun, 13 Dec 2026 15:52:00 GMT",
+      "summary": "Energy giant Origin has been hit with its second cyber security breach within months. In an announcement to the ASX on Monday, Origin said it was investigating a cyber security breach at its wholly ...",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Travelodge becomes latest UK company to suffer suspected cyber-attack as chain warns of breach",
+      "url": "https://www.lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2/",
+      "published": "Sun, 13 Dec 2026 15:27:00 GMT",
+      "summary": "The hotelier has suspended online booking amendments and cancellations as a precaution, following a series of cyber incidents affecting British organisations.",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Woolworths cyber attack: what it means for you, and what to do now",
+      "url": "https://www.oversixty.com.au/finance/woolworths-cyber-attack-what-it-means-for-you-and-what-to-do-now/",
+      "published": "Sun, 13 Dec 2026 15:21:00 GMT",
+      "summary": "Online shopping is still down, rewards points are patchy and scammers may know your name and birthday. Here's where things stand and how to protect yourself.",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Regional Australia Bank investigates cyberattack and potential data breach",
+      "url": "https://beinsure.com/news/regional-australia-bank-cyberattack-potential-data-breach/",
+      "published": "Sun, 13 Dec 2026 13:18:00 GMT",
+      "summary": "Regional Australia Bank is investigating a cyberattack that may have exposed customer contact details, account information and historical banking transactions ...",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "MDOT hit with cybersecurity attack, investigation underway",
+      "url": "https://www.localmemphis.com/article/news/local/mdot-cybersecurity-attack/522-29536b66-a803-4396-9255-9ec43d16a83f",
+      "published": "Sun, 13 Dec 2026 12:52:00 GMT",
+      "summary": "MEMPHIS, Tenn. — The Mississippi Department of Transportation is investigating a potential data breach after a cybersecurity attack. On Sunday, December 13, MDOT announced that it is working with ...",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "WhatsApp, Facebook and Instagram face global outage, Pakistan users affected",
+      "url": "https://english.aaj.tv/news/330484754/whatsapp-facebook-and-instagram-face-global-outage-pakistan-users-affected",
+      "published": "Sun, 13 Dec 2026 12:50:00 GMT",
+      "summary": "Users of WhatsApp, Facebook and Instagram reported difficulties accessing the platforms on Monday, with disruptions affecting Meta’s popular social media and messaging services in several countries, ...",
+      "category": "pakistan"
+    },
+    {
+      "title": "Full list of companies hit by cyber attacks this week as personal data stolen – is yours at risk?",
+      "url": "https://www.thesun.co.uk/money/41378129/companies-hit-by-cyber-attacks-data-stolen/",
+      "published": "Sun, 13 Dec 2026 07:43:00 GMT",
+      "summary": "SEVERAL of the UK’s largest banks, airlines and DIY chains have been hit with cyber attacks this week – with some reporting personal information has been stolen. AI has made it easier for ...",
+      "category": "cybersecurity"
+    }
+  ],
+  "assessment": {
+    "global": 3,
+    "regional": 8,
+    "local": 0,
+    "cyber": 9,
+    "official": 1
+  }
+}
